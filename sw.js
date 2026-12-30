@@ -1,6 +1,6 @@
 // Chaque version est téléchargée en entier avant de servir : jamais de mélange entre deux versions.
-const V = 2, CACHE = 'encre-v' + V;
-const CODE = ['coffre.js', 'textes.js', 'pacte.js', 'app.js', 'ecrire.js', 'style.css'].map(f => f + '?v=' + V);
+const V = 3, CACHE = 'encre-v' + V;
+const CODE = ['coffre.js', 'textes.js', 'aventure.js', 'pacte.js', 'app.js', 'ecrire.js', 'style.css'].map(f => f + '?v=' + V);
 const FILES = [...CODE, 'manifest.webmanifest', 'fonts/livre.woff2', 'fonts/livre-i.woff2', 'fonts/hanken.woff2', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple.png'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(CACHE);
